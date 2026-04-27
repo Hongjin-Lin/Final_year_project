@@ -2,14 +2,6 @@
 
 **Enhancing Social Media Rumor Detection with Graph Neural Network**
 
-## Table of Contents
-
-- [Environment Setup](#environment-setup)
-- [Data Preparation](#data-preparation)
-- [Experiment Steps](#experiment-steps)
-- [Reproduction Command](#reproduction-command)
-- [Project Structure](#project-structure)
-- [Citation](#citation)
 
 ## Environment Setup
 
